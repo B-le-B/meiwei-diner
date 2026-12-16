@@ -1,0 +1,1 @@
+ALTER TABLE "shop_settings" ADD COLUMN "theme" jsonb DEFAULT '{"mode":"gradient","colorFrom":"#f97316","colorTo":"#ef4444","imageUrl":"","textColor":"#ffffff","textMuted":0.9,"overlay":0.45}'::jsonb NOT NULL;
